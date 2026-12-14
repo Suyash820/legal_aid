@@ -1,0 +1,32 @@
+[
+  {
+    "id": "security_deposit_clause",
+    "doc_types": ["rental_agreement"],
+    "keywords": ["deposit", "security", "tenant"],
+    "clause_text": "Security Deposit: The Tenant shall provide a refundable security deposit equal to one month's rent, to be returned within 30 days of lease termination subject to deductions for damage."
+  },
+  {
+    "id": "maintenance_clause",
+    "doc_types": ["rental_agreement", "employment"],
+    "keywords": ["maintenance", "damage", "repair"],
+    "clause_text": "Maintenance: The Tenant shall keep the premises clean and deliver it back in the same condition subject to normal wear and tear."
+  },
+  {
+    "id": "confidentiality_clause",
+    "doc_types": ["nda", "employment", "contract"],
+    "keywords": ["confidential", "nda", "confidentiality"],
+    "clause_text": "Confidentiality: Both parties agree not to disclose Confidential Information to any third parties except as required by law."
+  },
+  {
+    "id": "termination_clause",
+    "doc_types": ["employment", "contract"],
+    "keywords": ["termination", "notice"],
+    "clause_text": "Termination: Either party may terminate this agreement by giving 30 days' written notice to the other party."
+  },
+  {
+    "id": "jurisdiction_clause",
+    "doc_types": ["contract", "rental_agreement", "nda"],
+    "keywords": ["jurisdiction", "court", "governing law"],
+    "clause_text": "Governing Law: This agreement shall be governed by the laws of the jurisdiction where the property is located, and disputes shall be subject to the exclusive jurisdiction of the competent courts there."
+  }
+]

@@ -1,0 +1,56 @@
+NON-DISCLOSURE AGREEMENT (NDA)
+
+This Non-Disclosure Agreement (the "Agreement") is entered into on this {{ date }} ("Effective Date"), by and between:
+
+DISCLOSING PARTY:
+Name: {{ party1_name }}
+Address: {{ party1_address }}
+(hereinafter referred to as the "Disclosing Party")
+
+AND
+
+RECEIVING PARTY:
+Name: {{ party2_name }}
+Address: {{ party2_address }}
+(hereinafter referred to as the "Receiving Party").
+
+WHEREAS, the Disclosing Party and Receiving Party wish to explore a business opportunity concerning {{ purpose | default("evaluating a potential business collaboration") }} (the "Authorized Purpose"); and
+WHEREAS, in connection with the Authorized Purpose, the Disclosing Party may disclose proprietary and confidential information to the Receiving Party.
+
+NOW, THEREFORE, the parties agree as follows:
+
+1. DEFINITION OF CONFIDENTIAL INFORMATION:
+"Confidential Information" refers to any proprietary information, technical data, trade secrets, business strategies, source code, financial records, customer details, or know-how disclosed directly or indirectly, whether in writing, oral, electronic, or visual format, marked or identifiable as confidential.
+
+2. OBLIGATIONS OF RECEIVING PARTY:
+The Receiving Party agrees to:
+a. Hold the Confidential Information in strict confidence and take reasonable precautions to protect it.
+b. Use the Confidential Information solely for the Authorized Purpose specified above.
+c. Disclose Confidential Information only to its employees or consultants who need to know such information for the Authorized Purpose and who are bound by confidentiality obligations at least as restrictive as this Agreement.
+
+3. EXCLUSIONS FROM CONFIDENTIALITY:
+Confidential Information does not include information that:
+a. Is or becomes publicly known through no breach of this Agreement by Receiving Party;
+b. Was already lawfully in Receiving Party's possession prior to disclosure;
+c. Is independently developed by Receiving Party without reference to or reliance on Disclosing Party's Confidential Information;
+d. Is required to be disclosed by applicable law or court order, provided prompt written notice is given to Disclosing Party.
+
+4. TERM AND DURATION:
+This Agreement and the confidentiality obligations herein shall remain in effect for a period of {{ term_years | default("2 (two)") }} years from the Effective Date, or until Disclosing Party releases Receiving Party in writing.
+
+5. RETURN OF MATERIALS:
+Upon written request or termination of discussions, Receiving Party shall immediately return or destroy all documents, notes, copies, or digital records containing Confidential Information.
+
+6. REMEDIES:
+Receiving Party acknowledges that any unauthorized disclosure or breach may cause irreparable harm for which monetary damages alone would be inadequate. Accordingly, Disclosing Party shall be entitled to seek injunctive relief in addition to any other remedies available at law or equity.
+
+7. GOVERNING LAW AND JURISDICTION:
+This Agreement shall be governed by and construed in accordance with the laws of India. Courts at {{ jurisdiction | default("New Delhi") }} shall have exclusive jurisdiction over any disputes.
+
+IN WITNESS WHEREOF, the parties hereto have executed this Non-Disclosure Agreement as of the date first above written.
+
+
+_________________________________             _________________________________
+DISCLOSING PARTY (Signature)                  RECEIVING PARTY (Signature)
+Name: {{ party1_name }}                        Name: {{ party2_name }}
+Title: __________________________             Title: __________________________

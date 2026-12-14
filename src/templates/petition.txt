@@ -1,0 +1,19 @@
+LEGAL PETITION
+
+Petitioner:
+{{ party1_name }}
+{{ party1_address }}
+
+Respondent:
+{{ party2_name }}
+{{ party2_address }}
+
+Purpose:
+{{ purpose }}
+
+The petitioner humbly states the facts and details of the matter and seeks necessary legal relief.
+
+Filed on: {{ date }}
+
+______________________
+Petitioner Signature

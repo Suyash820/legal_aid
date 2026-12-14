@@ -1,0 +1,35 @@
+GENERAL AFFIDAVIT
+
+BEFORE THE NOTARY PUBLIC / EXECUTIVE MAGISTRATE AT {{ jurisdiction | default("NEW DELHI, INDIA") }}
+
+I, {{ party1_name }}, son/daughter/spouse of ______________________________, aged about _____ years, residing at {{ party1_address }}, do hereby solemnly affirm and declare on oath as under:
+
+1. That I am a permanent resident of India residing at the address mentioned above and am fully competent to depose to this affidavit.
+
+2. That I am executing this affidavit for the purpose of {{ purpose | default("declaration and submission before competent legal authorities") }}.
+
+3. That the facts and statements in relation to {{ party2_name | default("the concerned parties") }} residing at {{ party2_address | default("the aforementioned location") }} are true and correct to the best of my personal knowledge and belief.
+
+4. That no material facts have been concealed, misstated, or misrepresented in this affidavit.
+
+5. That I undertake to indemnify and hold harmless any person or authority relying upon the representations made herein.
+
+
+DEPONENT
+(Signature of {{ party1_name }})
+
+
+VERIFICATION:
+Verified at {{ jurisdiction | default("New Delhi") }} on this {{ date }}, that the contents of paragraphs 1 to 5 of the above affidavit are true and correct to the best of my knowledge, belief, and records. No part of it is false and nothing material has been concealed therefrom.
+
+
+DEPONENT
+(Signature)
+
+
+Identified by me: __________________________ (Advocate)
+Sworn and signed before me on this {{ date }} at {{ jurisdiction | default("New Delhi") }}.
+
+
+NOTARY PUBLIC / OATH COMMISSIONER
+(Seal & Signature)

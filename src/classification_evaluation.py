@@ -32,7 +32,7 @@ def print_classification_metrics(y_true, y_pred):
 # -------------------------------
 if __name__ == "__main__":
     # Example: evaluate SVM predictions
-    PREDS_PATH = "../src/data/outputs/svm_preds.csv"
+    PREDS_PATH = "data/outputs/svm_preds.csv"
     Y_TRUE_COL = "y_test"
     Y_PRED_COL = "y_pred_svm"
 

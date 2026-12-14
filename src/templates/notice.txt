@@ -1,0 +1,43 @@
+LEGAL DEMAND NOTICE
+(Issued under instructions of the Client)
+
+Date: {{ date }}
+
+TO:
+Name: {{ party2_name }}
+Address: {{ party2_address }}
+
+FROM (ADVOCATE / SENDER):
+Name: {{ party1_name }}
+Address: {{ party1_address }}
+
+SUBJECT: LEGAL NOTICE REGARDING {{ purpose | default("BREACH OF OBLIGATIONS AND DEMAND FOR SETTLEMENT") }}
+
+Sir / Madam,
+
+Under instructions from and on behalf of my client {{ party1_name }}, residing at {{ party1_address }} (hereinafter referred to as "My Client"), I hereby serve upon you this Legal Notice:
+
+1. That My Client and you entered into a legal transaction / agreement dated {{ agreement_date | default(date) }} regarding {{ purpose }}.
+
+2. That as per the terms and representations made, you were obligated to fulfill designated commitments including timely payment / discharge of liabilities totaling Rs. {{ amount_due | default("___________") }}/-.
+
+3. That despite repeated reminders, communications, and follow-ups from My Client, you have failed, neglected, and refused to comply with your lawful obligations.
+
+4. That your deliberate non-performance and unjustified inaction constitutes a direct breach of contract, resulting in serious financial loss, harassment, and legal injury to My Client.
+
+NOW THEREFORE, I hereby call upon you through this Legal Notice to:
+a. Clear the outstanding sum / remedy the breach within {{ cure_days | default("15 (fifteen)") }} days from the date of receipt of this notice; and
+b. Pay a sum of Rs. {{ notice_cost | default("5,000") }}/- towards costs of this legal notice.
+
+TAKE NOTE that if you fail to comply with the requisitions of this notice within the stipulated 15 days period, My Client has given peremptory instructions to initiate appropriate civil and/or criminal proceedings against you in the competent court of law entirely at your own risk, cost, and legal consequences.
+
+A copy of this notice is retained in our office for future record and court production.
+
+
+Yours faithfully,
+
+
+____________________________________
+ADVOCATE / AUTHORIZED REPRESENTATIVE
+For and on behalf of {{ party1_name }}
+Address: {{ party1_address }}

@@ -3,8 +3,8 @@ import pandas as pd
 import textstat
 from langdetect import detect
 
-INPUT_FILE = "../src/data/processed/legal_dataset.csv"
-OUTPUT_FILE = "../src/data/processed/legal_dataset_enriched.csv"
+INPUT_FILE = "data/processed/legal_dataset.csv"
+OUTPUT_FILE = "data/processed/legal_dataset_enriched.csv"
 
 
 def extract_case_title(text):

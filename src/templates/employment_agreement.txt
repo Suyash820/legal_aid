@@ -1,0 +1,47 @@
+EMPLOYMENT AGREEMENT
+
+This Employment Agreement (the "Agreement") is entered into on {{ date }} at {{ jurisdiction | default("New Delhi, India") }}, by and between:
+
+EMPLOYER:
+Company / Organization: {{ party1_name }}
+Registered Office: {{ party1_address }}
+(hereinafter referred to as the "Company")
+
+AND
+
+EMPLOYEE:
+Name: {{ party2_name }}
+Residential Address: {{ party2_address }}
+(hereinafter referred to as the "Employee").
+
+WHEREAS, the Company desires to employ the Employee, and the Employee desires to accept employment with the Company for the role of {{ job_title | default("Specialist / Executive") }} in furtherance of {{ purpose | default("general business and operational management") }}.
+
+NOW IT IS MUTUALLY AGREED BETWEEN THE PARTIES AS FOLLOWS:
+
+1. APPOINTMENT AND PROBATION:
+The Employee is hereby appointed as {{ job_title | default("Executive") }} commencing on {{ date }}. The Employee shall serve a probation period of {{ probation_months | default("3") }} months, upon satisfactory completion of which employment will be confirmed in writing.
+
+2. DUTIES AND RESPONSIBILITIES:
+The Employee shall perform with dedication and integrity the duties assigned by the Company and shall devote their full working time and energy exclusively to the business of the Company.
+
+3. COMPENSATION AND BENEFITS:
+The Employee shall receive a total remuneration / CTC of Rs. {{ salary | default("___________") }}/- per annum, payable in monthly installments subject to statutory deductions (TDS, PF, etc.).
+
+4. CONFIDENTIALITY AND INTELLECTUAL PROPERTY:
+The Employee covenants that during and after employment, they will not disclose, use, or disseminate any proprietary information or trade secrets of the Company. All inventions, code, designs, and work products created by Employee in the course of employment shall belong solely and exclusively to the Company.
+
+5. NON-COMPETE AND NON-SOLICITATION:
+During the term of employment and for 12 months thereafter, Employee shall not directly or indirectly solicit customers, employees, or contractors of the Company.
+
+6. TERMINATION:
+Either party may terminate this employment by giving {{ notice_period | default("30 days") }} prior written notice or basic salary in lieu thereof. The Company reserves the right to terminate employment immediately without notice in case of misconduct, fraud, or material breach of Company policies.
+
+7. GOVERNING LAW:
+This Agreement shall be construed and governed in accordance with Indian law and subject to the jurisdiction of courts in {{ jurisdiction | default("New Delhi") }}.
+
+IN WITNESS WHEREOF, the parties hereto have signed this Employment Agreement on the date first mentioned.
+
+
+____________________________________          ____________________________________
+FOR THE EMPLOYER (Authorized Signatory)       EMPLOYEE (Signature)
+Name: {{ party1_name }}                        Name: {{ party2_name }}

@@ -105,10 +105,12 @@ def run_models(input_csv, out_dir):
         print(f"{feat}: {imp:.4f}")
 
     os.makedirs(out_dir, exist_ok=True)
+    import joblib
+    joblib.dump(svm, os.path.join(out_dir, "svm_model.pkl"))
     pd.DataFrame({"y_test": y_test, "y_pred_lr": y_pred_lr}).to_csv(os.path.join(out_dir, "linear_preds.csv"), index=False)
     pd.DataFrame({"y_test": yc_test, "y_pred_log": y_pred_log}).to_csv(os.path.join(out_dir, "logistic_preds.csv"), index=False)
     pd.DataFrame({"y_test": ym_test, "y_pred_svm": y_pred_svm}).to_csv(os.path.join(out_dir, "svm_preds.csv"), index=False)
-    print(f"[INFO] Saved predictions to {out_dir}")
+    print(f"[INFO] Saved predictions and model to {out_dir}")
 
 if __name__ == "__main__":
     run_models("../src/data/processed/legal_dataset_enriched.csv", "../src/data/outputs")

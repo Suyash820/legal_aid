@@ -1,0 +1,57 @@
+RENTAL AGREEMENT
+
+This Rental Agreement is made and entered into on this {{ date }}, at {{ jurisdiction | default("New Delhi, India") }}, by and between:
+
+LESSOR / LANDLORD:
+Name: {{ party1_name }}
+Address: {{ party1_address }}
+(hereinafter referred to as the "LESSOR", which expression shall include their legal heirs, executors, administrators, and assigns) of the FIRST PART;
+
+AND
+
+LESSEE / TENANT:
+Name: {{ party2_name }}
+Address: {{ party2_address }}
+(hereinafter referred to as the "LESSEE", which expression shall include their legal heirs, executors, administrators, and assigns) of the SECOND PART.
+
+WHEREAS:
+A. The Lessor is the sole and absolute owner of the premises situated at {{ property_address | default(party1_address) }} (hereinafter referred to as the "Premises").
+B. The Lessee has approached the Lessor to take on lease the Premises for residential/commercial purposes under {{ purpose | default("residential occupancy") }}.
+
+NOW THIS AGREEMENT WITNESSETH AND IT IS HEREBY MUTUALLY AGREED BY AND BETWEEN THE PARTIES HERETO AS FOLLOWS:
+
+1. TENURE AND TERM:
+The tenancy shall be for a fixed period of {{ duration_months | default("11") }} months commencing from {{ date }} and expiring on the completion of the term unless terminated earlier in accordance with the provisions of this Agreement.
+
+2. RENT AND PAYMENTS:
+The Lessee agrees to pay the Lessor a monthly rent of Rs. {{ monthly_rent | default("___________") }}/- (Rupees ________________________________ Only), payable in advance on or before the {{ rent_due_day | default("5th") }} day of each English calendar month.
+
+3. SECURITY DEPOSIT:
+The Lessee has deposited with the Lessor an interest-free refundable security deposit of Rs. {{ security_deposit | default("___________") }}/-. This deposit shall be refunded to the Lessee at the time of handing over vacant and peaceful possession of the Premises, subject to deductions for unpaid bills or damages beyond normal wear and tear.
+
+4. MAINTENANCE AND UTILITIES:
+The Lessee shall bear and promptly pay all electricity, water, internet, and municipal utility charges incurred during the tenancy period according to actual meter readings.
+
+5. RESTRICTIONS AND USE:
+The Lessee shall use the Premises strictly for {{ purpose | default("residential purposes") }} and shall not assign, sublet, or part with possession of the Premises or any portion thereof without the prior written consent of the Lessor. No illegal, immoral, or hazardous activities shall be carried on within the Premises.
+
+6. REPAIRS AND ALTERATIONS:
+The Lessee shall maintain the Premises in good condition. The Lessee shall not make any major structural changes, alterations, or additions without prior written permission from the Lessor.
+
+7. TERMINATION AND NOTICE:
+Either party may terminate this agreement prior to expiry by serving {{ notice_period | default("1 (one) month") }} written notice to the other party, or payment of rent in lieu thereof.
+
+8. GOVERNING LAW AND DISPUTE RESOLUTION:
+This agreement shall be governed by the laws of India. Any disputes arising hereunder shall be subject to the exclusive jurisdiction of the competent courts at {{ jurisdiction | default("New Delhi") }}.
+
+IN WITNESS WHEREOF, the Lessor and Lessee have set their respective hands to this Agreement on the day, month, and year first written above.
+
+
+__________________________                    __________________________
+LESSOR (Signature)                           LESSEE (Signature)
+Name: {{ party1_name }}                       Name: {{ party2_name }}
+
+
+WITNESSES:
+1. Name: _____________________                 2. Name: _____________________
+   Address: __________________                    Address: __________________

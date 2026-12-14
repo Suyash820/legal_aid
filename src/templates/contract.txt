@@ -1,0 +1,24 @@
+CONTRACT AGREEMENT
+
+This Contract is made on {{ date }} between:
+
+Party A:
+{{ party1_name }}
+{{ party1_address }}
+
+Party B:
+{{ party2_name }}
+{{ party2_address }}
+
+Purpose of Agreement:
+{{ purpose }}
+
+Terms:
+1. Both parties agree to act in good faith.
+2. Duties shall be fulfilled promptly.
+3. Breach of terms may lead to termination.
+
+Signatures:
+
+______________________        ______________________
+Party A                       Party B

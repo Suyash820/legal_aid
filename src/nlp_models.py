@@ -35,7 +35,7 @@ def load_models(model_name="t5-small"):
     tokenizer = T5Tokenizer.from_pretrained(model_name)
     model = T5ForConditionalGeneration.from_pretrained(model_name)
 
-    summarizer = pipeline("summarization", model=model, tokenizer=tokenizer, device=device)
+    summarizer = pipeline("text-generation", model=model, tokenizer=tokenizer, device=device)
     
     if device == 0:
         model.to("cuda")  # explicitly move model to GPU memory
@@ -54,8 +54,11 @@ def truncate_text(text, max_tokens=512):
 def generate_summary(summarizer, text: str, max_len=200, min_len=60) -> str:
     try:
         short_text = truncate_text(text, 512)
+        # T5 requires the prefix "summarize: " 
+        short_text = "summarize: " + short_text
         result = summarizer(short_text, max_length=max_len, min_length=min_len, do_sample=False)
-        return result[0]["summary_text"]
+        # Using text-generation returns 'generated_text' instead of 'summary_text'
+        return result[0]["generated_text"]
     except Exception as e:
         return f"[ERROR: {e}]"
 
@@ -92,8 +95,8 @@ def process_dataset(input_path: str, output_path: str, model_name="t5-small", li
 
 #   Main Function
 if __name__ == "__main__":
-    INPUT_PATH = "../src/data/processed/legal_dataset_enriched.csv"
-    OUTPUT_PATH = "../src/data/processed/legal_simplified_summary.csv"
+    INPUT_PATH = "data/processed/legal_dataset_enriched.csv"
+    OUTPUT_PATH = "data/outputs/legal_simplified_summary.csv"
 
     process_dataset(
         input_path=INPUT_PATH,

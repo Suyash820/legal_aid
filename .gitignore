@@ -27,11 +27,15 @@ Thumbs.db
 
 # Models, checkpoints
 /models/
+*.pkl
+*.joblib
 
 # Logs and outputs
 *.log
 *.csv
 /data/outputs/
+/output/
+src/outputs/
 
 # Hugging Face cache
 cache/
@@ -59,6 +63,9 @@ desktop.ini
 
 # Secrets
 secrets.json
+.env
+.env.*
+!.env.example
 
 # Don't accidentally commit large datasets
 **/data/**
